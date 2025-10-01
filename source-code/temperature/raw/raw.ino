@@ -16,22 +16,21 @@ void setup() {
   Serial.begin(9600);
   Serial.println("mulai.....");
   sensors.begin();
-  sensors.setResolution(12);
-  // sensors.requestTemperatures();
-  // float tempC = sensors.getTempCByIndex(0);
-  // Serial.print("test data: ");
-  // Serial.println(tempC);
-  delay(60 * 1000);
+  delay(10*1000);
+  sensors.requestTemperatures();
+  for(int u=0;u<60;u++){
+    sensors.getTempCByIndex(0);
+  }
+  delay(40 * 1000);
 }
 
 void loop() {
     sensors.requestTemperatures();
     float tempC = sensors.getTempCByIndex(0);
-
     
     Serial.print(detik);
     Serial.print(". ");
-    Serial.print(", raw:");
+    Serial.print("raw:");
     Serial.println(tempC); 
     delay(1000);
     detik++;

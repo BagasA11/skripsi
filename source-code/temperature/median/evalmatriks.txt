@@ -1,0 +1,20 @@
+First index >= 99 in raw_array: 1
+First index >= 99 in median10_array: 1
+First index >= 99 in median20_array: 1
+First index >= 99 in median30_array: 1
+
+Standard Deviation of raw_array_99: 0.189
+RMSE of raw_array_99 (vs 100): 0.346
+MAE of raw_array_99 (vs 100): 0.300
+
+Standard Deviation of median10_array_99: 0.240
+RMSE of median10_array_99 (vs 100): 0.358
+MAE of median10_array_99 (vs 100): 0.324
+
+Standard Deviation of median20_array_99: 0.281
+RMSE of median20_array_99 (vs 100): 0.339
+MAE of median20_array_99 (vs 100): 0.309
+
+Standard Deviation of median30_array_99: 0.303
+RMSE of median30_array_99 (vs 100): 0.323
+MAE of median30_array_99 (vs 100): 0.295

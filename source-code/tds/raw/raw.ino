@@ -3,6 +3,7 @@
 #include <DallasTemperature.h>
 #include "EEPROM.h"
 
+#define EEPROM_SIZE 12 //max:512B
 #define TdsSensorPin 34 //d34
 // ds18b20 config
 #define oneWirePin 18 //one wire d4 
@@ -19,8 +20,9 @@ int second = 1;
 void setup() {
   // put your setup code here, to run once:
   Serial.begin(9600);
-  pinMode(oneWirePin, INPUT); 
-  pinMode(TdsSensorPin, INPUT); 
+  EEPROM.begin(EEPROM_SIZE);
+  // pinMode(oneWirePin, INPUT); 
+  // pinMode(TdsSensorPin, INPUT); 
   sensors.begin();
   sensors.requestTemperatures();
   temperature = sensors.getTempCByIndex(0);
@@ -41,10 +43,14 @@ void loop() {
   tdsValue = gravityTds.getTdsValue();  // then get the value
   
   Serial.print("suhu: "); Serial.println(temperature);
-  Serial.print(tdsValue,0);
-  Serial.println("ppm");
+  // Serial.print(tdsValue,0);
+  // Serial.println("ppm");
+  // kValue = ec
   Serial.print("kvalue: "); Serial.println(gravityTds.getKvalue());
   Serial.print("ec25: "); Serial.println(gravityTds.getEcValue());
+  Serial.print("analog Value: "); Serial.println(gravityTds.getAnalogValue());
+  Serial.print("analog pin: "); Serial.println(gravityTds.getPin());
+  Serial.print("voltage: "); Serial.println(gravityTds.getVoltage());
   Serial.println();
-  delay(1000);
+  delay(5000U);
 }

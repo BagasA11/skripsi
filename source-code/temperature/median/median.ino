@@ -39,7 +39,14 @@ void setup() {
   Serial.begin(9600);
   sensors.begin();
   Serial.println("setup");
-  delay(60 * 1000);
+  delay(10*1000);
+  sensors.requestTemperatures();
+  for(int u=0;u<60;u++){
+    sensors.getTempCByIndex(0);
+  }
+
+  delay(40*1000);
+  Serial.println();
 }
 
 void loop() {

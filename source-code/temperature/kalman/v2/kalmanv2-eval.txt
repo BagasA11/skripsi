@@ -1,0 +1,21 @@
+First index >= 99 in raw_array: 2
+First index >= 99 in k1_array: 4
+First index >= 99 in k2_array: 5
+First index >= 99 in k3_array: 6
+
+Raw Array99 Standard Deviation: 0.3148
+K1 Array99 Standard Deviation: 0.3235
+K2 Array99 Standard Deviation: 0.3241
+K3 Array99 Standard Deviation: 0.3452
+
+Raw RMSE: 0.4088
+Raw MAE: 0.3094
+
+K1 RMSE: 0.4107
+K1 MAE: 0.3137
+
+K2 RMSE: 0.4082
+K2 MAE: 0.3105
+
+K3 RMSE: 0.4147
+K3 MAE: 0.3177

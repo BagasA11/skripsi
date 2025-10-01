@@ -28,8 +28,15 @@ void setup() {
   Serial.begin(9600);
   Serial.println("mulai....");
   sensors.begin();
-  sensors.setResolution(12);
-  delay(90*1000);
+  delay(15*1000);
+  sensors.requestTemperatures();
+  for(int u=0;u<60;u++){
+    sensors.getTempCByIndex(0);
+  }
+  Serial.println();
+  Serial.println();
+
+  delay(30*1000);
 }
 
 void loop() {

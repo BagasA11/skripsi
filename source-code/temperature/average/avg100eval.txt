@@ -1,0 +1,35 @@
+First index >= 99 in raw_array: 1
+First index >= 99 in average10_array: 1
+First index >= 99 in average20_array: 1
+First index >= 99 in average30_array: 1
+
+# Calculate RMSE, MAE, and Standard Deviation for error arrays from index >= 99
+
+# Raw Error from index >= 99
+raw99_mse = np.mean(error99_raw**2)
+raw99_rmse = np.sqrt(raw99_mse)
+raw99_mae = np.mean(np.abs(error99_raw))
+raw99_std = np.std(error99_raw)
+
+# Average10 Error from index >= 99
+avg10_mse = np.mean(error99_avg10**2)
+avg10_rmse = np.sqrt(avg10_mse)
+avg10_mae = np.mean(np.abs(error99_avg10))
+avg10_std = np.std(error99_avg10)
+
+# Average20 Error from index >= 99
+avg20_mse = np.mean(error99_avg20**2)
+avg20_rmse = np.sqrt(avg20_mse)
+avg20_mae = np.mean(np.abs(error99_avg20))
+avg20_std = np.std(error99_avg20)
+
+# Average30 Error from index >= 99
+avg30_mse = np.mean(error99_avg30**2)
+avg30_rmse = np.sqrt(avg30_mse)
+avg30_mae = np.mean(np.abs(error99_avg30))
+avg30_std = np.std(error99_avg30)
+
+print(f"Raw Error (>=99) - RMSE: {raw99_rmse:.4f}, MAE: {raw99_mae:.4f}, Std Dev: {raw99_std:.4f}")
+print(f"Average10 Error (>=99) - RMSE: {avg10_rmse:.4f}, MAE: {avg10_mae:.4f}, Std Dev: {avg10_std:.4f}")
+print(f"Average20 Error (>=99) - RMSE: {avg20_rmse:.4f}, MAE: {avg20_mae:.4f}, Std Dev: {avg20_std:.4f}")
+print(f"Average30 Error (>=99) - RMSE: {avg30_rmse:.4f}, MAE: {avg30_mae:.4f}, Std Dev: {avg30_std:.4f}")
