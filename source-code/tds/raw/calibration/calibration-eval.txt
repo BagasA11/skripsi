@@ -1,0 +1,5 @@
+Standard deviation for raw values: 4.761748908401899
+Standard deviation for origin values: 4.809847382224145
+
+RMSE for raw values: 4.818599035681085
+RMSE for origin values: 7.502674618606153

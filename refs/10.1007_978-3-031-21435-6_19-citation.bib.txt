@@ -1,0 +1,19 @@
+@InProceedings{10.1007/978-3-031-21435-6_19,
+author="Nemlaha, Eduard
+and St{\v{r}}elec, Peter
+and Hor{\'a}k, Tibor
+and Kov{\'a}{\v{c}}, Szabolcs
+and Tanu{\v{s}}ka, Pavol",
+editor="Silhavy, Radek
+and Silhavy, Petr
+and Prokopova, Zdenka",
+title="Suitability of MQTT and REST Communication Protocols for AIoT or IIoT Devices Based on ESP32 S3",
+booktitle="Software Engineering Application in Systems Design",
+year="2023",
+publisher="Springer International Publishing",
+address="Cham",
+pages="225--233",
+abstract="Internet of Things (IoT) devices are not just simple devices anymore. The introduction of industry IoT (IIoT) and Artificial Intelligence of Things (AIoT) creates new challenges in terms of communication. The presented comparation shows the advantages and disadvantages of two communication protocols, which are suitable for new coming generation of IoT devices. Message Queuing Telemetry Transport (MQTT) and Representational State Transfer (REST) can provide extended functions for data acquisition and they offer different options in terms of data transfer. A demonstration of the integration of IoT devices is shown, based on both protocols and there are classified from the functional perspective in terms of Industry 4.0. The experiment is built on the ESP32 S3 development board and data are processed by Node-Red flow. Data are acquired and saved into relation database. Verification of data transfer is performed and is visible on the dashboard. The transfer of data and connections were also recorded. The IoT device sends three data types, which are produced by sensors. Data types were selected to demonstrate a possibility how to work with standard data types like char variables or numerical values but main topic is to show how to transfer binary or complex data structures like JavaScript Object Notation (JSON). The experiment also demonstrates how communication protocol can impact the power consumption of a device.",
+isbn="978-3-031-21435-6"
+}
+
